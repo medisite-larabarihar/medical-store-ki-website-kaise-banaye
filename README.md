@@ -91,6 +91,19 @@ MediSite pharmacy ko yeh details publish karne aur counter ke QR code se website
 share karne mein madad karta hai. Yeh ek publishing tool hai, legal
 certification service nahi.
 
+## Order na maanne par kya hua?
+
+Lucknow mein FSDA ne 13 hospital pharmacies ko notice diye. 1 October 2026 ke
+order ka paalan na karne par inmein se 9 pharmacies ke licence suspend kar diye
+gaye. Yeh khabar
+[Navbharat Times](https://navbharattimes.indiatimes.com/state/uttar-pradesh/lucknow/fsda-notices-against-hospitals-licenses-pharmacies-suspended/articleshow/136242370.cms)
+aur [Times of India](https://timesofindia.indiatimes.com/city/lucknow/fsda-suspends-licenses-of-9-hospital-pharmacies/articleshow/136232834.cms)
+ne di.
+
+[Medical Dialogues](https://medicaldialogues.in/news/industry/pharma/up-directs-hospital-pharmacies-to-display-medicine-purchase-selling-prices-launches-statewide-drive-185260)
+ke anusaar 2 December 2026 tak 149 hospitals aur pharmacies ne rate dikhane ka
+yeh niyam apna liya tha. Baaki ke liye 31 December ki aakhri date tay ki gayi.
+
 ## MediSite hi kyon?
 
 - Pharmacy ki details, licence aur stock update ke liye hi bana hai.
