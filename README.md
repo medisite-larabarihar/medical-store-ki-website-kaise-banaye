@@ -91,7 +91,7 @@ MediSite pharmacy ko yeh details publish karne aur counter ke QR code se website
 share karne mein madad karta hai. Yeh ek publishing tool hai, legal
 certification service nahi.
 
-## Order na maanne par kya hua?
+### Lucknow mein action
 
 Lucknow mein FSDA ne 13 hospital pharmacies ko notice diye. 1 October 2026 ke
 order ka paalan na karne par inmein se 9 pharmacies ke licence suspend kar diye
