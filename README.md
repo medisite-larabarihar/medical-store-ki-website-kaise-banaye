@@ -83,7 +83,7 @@ di hai.
 keemat) batane ki shart hospital pharmacies par laagu hai, un par bhi jo bharti
 mareezon ko dawa deti hain aur jinke alawa mareezon ke paas koi aur option nahi
 hota. Apne store ke liye maujooda nirdesh FSDA office se confirm karein. Dekhein
-[UP sarkar ka press note](https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_3c9436ef-2fba-4503-9d72-81340ec9eba5.pdf#page=2),
+[BW Healthcare World](https://www.bwhealthcareworld.com/article/up-mandates-hospitals-to-disclose-medicine-purchase-and-selling-prices-636738),
 [The Indian Express](https://indianexpress.com/article/cities/lucknow/up-government-hospital-pharmacies-prices-medicines-10909769/)
 aur [Medical Dialogues](https://medicaldialogues.in/news/industry/pharma/up-directs-hospital-pharmacies-to-display-medicine-purchase-selling-prices-launches-statewide-drive-185260).
 
